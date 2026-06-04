@@ -1,10 +1,4 @@
-Project 3: README
-Brady Mills
-Professor Scott Weiss
-CMSCI 355 B
-12/1/2025
-
-# Battleship: Client/Server Application
+# Battleship: TCP Client/Server Application
 A classic Battleship game implemented as a TCP application with:
 - Python server (game logic)
 - Java client (user interaction & GUI implementation)
@@ -84,6 +78,10 @@ A classic Battleship game implemented as a TCP application with:
 ### Quit
 - Notifies the server
 - Closes the client application cleanly
+
+### Author
+
+Brady Mills
 
 
 ## Usage Notes
